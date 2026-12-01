@@ -93,7 +93,8 @@
            font-size: 1.5rem; font-weight: 700; color: var(--sea-deep); text-decoration: none; }
   .channels { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .4rem; }
   .channel { background: #fff; border: 1px solid #f0c4ba; color: var(--accent);
-             padding: .3rem .85rem; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+             padding: .3rem .85rem; border-radius: 999px; font-size: .9rem; font-weight: 600;
+             text-decoration: none; display: inline-block; }
 
   footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line);
            margin-top: 2.5rem; padding-top: .9rem; text-align: center; }
@@ -211,9 +212,9 @@
     <a class="phone" href="tel:+79887135912">+7 988 713-59-12</a>
     <p>Звонок, WhatsApp, Telegram</p>
     <div class="channels">
-      <span class="channel">Позвонить</span>
-      <span class="channel">Max</span>
-      <span class="channel">WhatsApp</span>
+      <a class="channel" href="tel:+79887135912">Позвонить</a>
+      <a class="channel" href="https://max.ru" target="_blank" rel="noopener">Max</a>
+      <a class="channel" href="https://wa.me/79887135912">WhatsApp</a>
     </div>
     <p style="margin-top:.9rem;">Позвоните или напишите — ответим, подскажем ближайший центр и пригласим на первое занятие.</p>
   </div>
